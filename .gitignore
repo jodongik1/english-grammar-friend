@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+
+# PowerPoint temp/lock files
+~$*.pptx
+
+# IDE
+.vscode/
+.idea/
+
+# Superpowers workflow cache (local-only artifacts)
+.superpowers/

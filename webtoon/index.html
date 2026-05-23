@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>영문법 친구 — 연우와 이안의 7장 영어 정복기</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .hero {
+      text-align: center;
+      padding: 60px 24px 32px;
+    }
+    .hero h1 {
+      font-size: 32px;
+      margin-bottom: 8px;
+      color: #1f2937;
+    }
+    .hero .subtitle {
+      font-size: 16px;
+      color: #6b7280;
+      margin-bottom: 16px;
+    }
+    .hero .intro {
+      font-size: 14px;
+      color: #4b5563;
+      max-width: 480px;
+      margin: 0 auto;
+      line-height: 1.7;
+      background: white;
+      border: 1px solid #f5d97a;
+      border-radius: 12px;
+      padding: 16px 20px;
+    }
+    .toc {
+      display: grid;
+      gap: 12px;
+      padding: 16px 16px 32px;
+    }
+    .toc a {
+      display: block;
+      background: white;
+      border: 2px solid #f5d97a;
+      border-radius: 12px;
+      padding: 16px 20px;
+      text-decoration: none;
+      color: #1f2937;
+      transition: transform 0.1s, border-color 0.1s;
+    }
+    .toc a:hover {
+      transform: translateY(-2px);
+      border-color: #f59e0b;
+    }
+    .toc .chapter-num {
+      font-size: 12px;
+      color: #92400e;
+      font-weight: 700;
+      letter-spacing: 2px;
+    }
+    .toc .chapter-title {
+      font-size: 18px;
+      font-weight: 700;
+      margin-top: 4px;
+    }
+    .toc .chapter-desc {
+      font-size: 13px;
+      color: #6b7280;
+      margin-top: 6px;
+    }
+    .characters {
+      padding: 0 16px 24px;
+    }
+    .characters h2 {
+      font-size: 16px;
+      color: #6b7280;
+      text-align: center;
+      letter-spacing: 2px;
+      margin-bottom: 12px;
+    }
+    .character-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    .character-card {
+      background: white;
+      border: 1px solid #e5e7eb;
+      border-radius: 12px;
+      padding: 12px;
+      text-align: center;
+    }
+    .character-card.yeonwoo {
+      background: #fff8dc;
+      border-color: #f5d97a;
+    }
+    .character-card.ian {
+      background: #e0f2fe;
+      border-color: #7dd3fc;
+    }
+    .character-card .icon {
+      font-size: 32px;
+    }
+    .character-card .name {
+      font-weight: 700;
+      font-size: 14px;
+      margin-top: 4px;
+    }
+    .character-card .role {
+      font-size: 12px;
+      color: #6b7280;
+      margin-top: 2px;
+    }
+    .footer-note {
+      text-align: center;
+      font-size: 12px;
+      color: #6b7280;
+      padding: 16px;
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+  <main class="webtoon-container">
+    <header class="hero">
+      <h1>영문법 친구</h1>
+      <p class="subtitle">연우와 이안의 7장 영어 정복기</p>
+      <div class="intro">
+        영문법 마스터 친구 <strong>연우</strong>가 영어 좌절한 친구 <strong>이안</strong>에게
+        <em>친구처럼</em> 설명해주는 한국 웹툰 스타일 영문법 책. 각 챕터는 <em>좌절 → 만남 → 깨달음 → 적용</em>
+        4막 스토리로 구성됩니다.
+      </div>
+    </header>
+
+    <div class="characters">
+      <h2>등장인물</h2>
+      <div class="character-row">
+        <div class="character-card yeonwoo">
+          <div class="icon">🤓</div>
+          <div class="name">연우</div>
+          <div class="role">22, 영문과 / 마스터</div>
+        </div>
+        <div class="character-card ian">
+          <div class="icon">🤔</div>
+          <div class="name">이안</div>
+          <div class="role">22, 공대 / 학생</div>
+        </div>
+      </div>
+    </div>
+
+    <nav class="toc">
+      <a href="chapters/01-sentence-structure.html">
+        <div class="chapter-num">CHAPTER 1</div>
+        <div class="chapter-title">영어 문장 구조</div>
+        <div class="chapter-desc">1~5형식, 자리가 곧 의미</div>
+      </a>
+      <a href="chapters/02-to-infinitive.html">
+        <div class="chapter-num">CHAPTER 2</div>
+        <div class="chapter-title">to부정사</div>
+        <div class="chapter-desc">동사 → 명사 변신 ("~는 것")</div>
+      </a>
+      <a href="chapters/03-gerund.html">
+        <div class="chapter-num">CHAPTER 3</div>
+        <div class="chapter-title">동명사</div>
+        <div class="chapter-desc">또 다른 동사→명사 (행위 자체 강조)</div>
+      </a>
+      <a href="chapters/04-participle.html">
+        <div class="chapter-num">CHAPTER 4</div>
+        <div class="chapter-title">분사</div>
+        <div class="chapter-desc">동사 → 형용사 (현재/과거)</div>
+      </a>
+      <a href="chapters/05-verb-types.html">
+        <div class="chapter-num">CHAPTER 5</div>
+        <div class="chapter-title">동사의 종류</div>
+        <div class="chapter-desc">be · 일반 · 조 · 사역동사</div>
+      </a>
+      <a href="chapters/06-twelve-tenses.html">
+        <div class="chapter-num">CHAPTER 6 · BOSS</div>
+        <div class="chapter-title">12시제</div>
+        <div class="chapter-desc">시점 × 상태 = 12</div>
+      </a>
+      <a href="chapters/07-parts-of-speech.html">
+        <div class="chapter-num">CHAPTER 7 · 정리편</div>
+        <div class="chapter-title">8품사</div>
+        <div class="chapter-desc">전체 영문법 지도 완성</div>
+      </a>
+    </nav>
+
+    <div class="footer-note">
+      이미지가 placeholder로 보이면, <code>prompts/chNN-prompts.md</code>의 AI 프롬프트로<br>
+      이미지를 생성해 <code>images/chNN/</code>에 저장하세요.
+    </div>
+  </main>
+</body>
+</html>
